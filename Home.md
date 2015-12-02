@@ -1,4 +1,4 @@
-Welcome to the Influence-Factor-in-CNGF-algorithm wiki!
+
 clc
 clear all
 b=load('facebook.dat');
