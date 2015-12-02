@@ -1,5 +1,5 @@
 
-clc
+`clc
 clear all
 b=load('facebook.dat');
 data=[b(:,1) b(:,2)];
@@ -150,4 +150,4 @@ parfor k = 1:x1
 end
 
 
-save('Complete_sim.mat');
+save('Complete_sim.mat');`
